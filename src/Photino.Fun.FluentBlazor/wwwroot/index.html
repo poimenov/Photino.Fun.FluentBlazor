@@ -3,12 +3,14 @@
 
 <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-    <title>Photino.Fun.FluentBlazor</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <base href="/" />
+    <script src="js/theme.js"></script>
     <link href="_content/Microsoft.FluentUI.AspNetCore.Components/css/reboot.css" rel="stylesheet" />
-    <link href="app.css" rel="stylesheet" />
-    <link rel="stylesheet" href="Photino.Fun.FluentBlazor.styles.css" />
+    <link rel="stylesheet" href="css/app.css" />
+    <link rel="stylesheet" href="css/custom.css" />
+    <link href="Photino.Fun.FluentBlazor.styles.css" rel="stylesheet" />
+    <script type="importmap"></script>
 </head>
 
 <body>
@@ -19,10 +21,11 @@
         </svg>
         <div class="loading-progress-text"></div>
     </div>
+
     <div id="blazor-error-ui">
         An unhandled error has occurred.
-        <a href="" class="reload">Reload</a>
-        <a class="dismiss">🗙</a>
+        <a href="." class="reload">Reload</a>
+        <span class="dismiss">🗙</span>
     </div>
     <script src="_framework/blazor.webview.js"></script>
 </body>

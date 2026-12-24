@@ -3,12 +3,27 @@
     <OutputType>WinExe</OutputType>
     <TargetFramework>net10.0</TargetFramework>
     <NoDefaultLaunchSettingsFile>True</NoDefaultLaunchSettingsFile>
+    <PublishTrimmed>false</PublishTrimmed>
+    <Tailcalls>false</Tailcalls>
     <ApplicationIcon>wwwroot/favicon.ico</ApplicationIcon>
   </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+  </PropertyGroup>
   <ItemGroup>
-    <Compile Include="AppSettings.fs" />
-    <Compile Include="Services.fs" />
-    <Compile Include="App.fs" />
+    <Compile Include="Configuration/AppSettings.fs" />
+    <Compile Include="Domain/Domain.fs" />
+    <Compile Include="Services/Interfaces.fs" />
+    <Compile Include="Services/Implementations.fs" />
+    <Compile Include="Presentation/State/ShareStore.fs" />
+    <Compile Include="Presentation/Components/AppHeader.fs" />
+    <Compile Include="Presentation/Components/AppFooter.fs" />
+    <Compile Include="Presentation/Components/NavMenu.fs" />
+    <Compile Include="Presentation/Pages/HomePage.fs" />
+    <Compile Include="Presentation/Pages/FetchDataPage.fs" />
+    <Compile Include="Presentation/Pages/CounterPage.fs" />
+    <Compile Include="Presentation/App.fs" />
     <Compile Include="Program.fs" />
   </ItemGroup>
   <ItemGroup>
@@ -20,17 +35,22 @@
     <Content Update="log4net.config">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
-  </ItemGroup>  
+  </ItemGroup>
+  <ItemGroup>
+    <Content Remove="Domain\Samples\**" />
+  </ItemGroup>
   <ItemGroup>
     <PackageReference Include="FSharp.Data" Version="8.*" />
-    <PackageReference Include="log4net" Version="3.3.0" />
+    <PackageReference Include="log4net" Version="3.6.0" />
     <PackageReference Include="Photino.Blazor" Version="4.0.13" />
-    <PackageReference Include="Fun.Blazor.Wasm" Version="4.1.*" />
+    <PackageReference Include="Fun.Blazor.Server" Version="4.1.*" />
     <PackageReference Include="Fun.Blazor.Microsoft.Web" Version="10.0.*" />
-    <PackageReference Include="Fun.Blazor.Microsoft.FluentUI" Version="4.*" />
-    <PackageReference Include="Microsoft.FluentUI.AspNetCore.Components.Icons" Version="4.*" />
-    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="10.0.*" />
+    <PackageReference Include="Fun.Blazor.Microsoft.FluentUI" Version="5.0.1" />
+    <PackageReference Include="Microsoft.FluentUI.AspNetCore.Components" Version="5.1.0" />
+    <PackageReference Include="Microsoft.FluentUI.AspNetCore.Components.Icons" Version="5.1.0" />
+    <PackageReference Include="Microsoft.AspNetCore.WebUtilities" Version="10.0.16" />
     <PackageReference Include="Microsoft.Extensions.Localization" Version="10.0.*" />
-    <PackageReference Include="Microsoft.Extensions.Logging.Log4Net.AspNetCore" Version="8.0.0" />     
+    <PackageReference Include="Microsoft.Extensions.Logging.Log4Net.AspNetCore" Version="10.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Validation" Version="10.0.16" />
   </ItemGroup>
 </Project>

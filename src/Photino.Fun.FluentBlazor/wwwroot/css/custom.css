@@ -1,0 +1,72 @@
+.image-logo {
+  width: 40px;
+  height: 40px;  
+  fill: var(--colorBrandBackground2Hover);
+}
+
+.app-name {
+    font-size: 40px;
+    font-weight: bolder;
+    color: var(--colorBrandForeground2Hover);
+    text-decoration-line: none;
+    -webkit-text-stroke: 2px var(--colorBrandStroke2Contrast);
+}
+
+.scrollable-submenu > fluent-menu-list[slot="submenu"] {
+    max-height: 200px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    position-area: left span-bottom;
+    position-try-fallbacks: flip-block, flip-inline;
+    inset: auto;
+    margin: 0;
+}
+
+.navigation-pane {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    flex: 0 0 56px;
+    width: 56px;
+    min-width: 56px;
+    min-height: 0;
+    overflow: hidden;
+    --nav-bg-color: var(--navigation-item-background);
+    --nav-bg-hover: var(--navigation-item-hover-background);
+    background-color: var(--colorNeutralBackground2);
+}
+
+.navigation-pane.expanded {
+    flex-basis: 200px;
+    width: 200px;
+    min-width: 200px;
+}
+
+.navigation-pane .fluent-nav {
+    box-sizing: border-box;
+    flex: 1 1 0;
+    width: 100%;
+    min-width: 100%;
+    min-height: 0;
+    background-color: var(--colorNeutralBackground2);
+}
+
+.nav-collapse-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 40px;
+    width: 40px;
+    height: 40px;
+    margin: 8px;
+    border: 0;
+    border-radius: 4px;
+    background: var(--colorNeutralBackground2);
+    color: var(--colorNeutralForeground1);
+    font: inherit;
+    cursor: pointer;
+}
+
+.nav-collapse-toggle:hover {
+    background: var(--colorNeutralBackground2Hover, var(--colorNeutralBackground3));
+}

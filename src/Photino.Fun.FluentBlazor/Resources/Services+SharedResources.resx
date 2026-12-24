@@ -1,26 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
-<root>        
-    <data name="SwitchTheme" xml:space="preserve">
-        <value>Switch Theme</value>
-    </data> 
+<root>
+    <data name="SwitchToLightMode" xml:space="preserve">
+        <value>Switch To Light Mode</value>
+    </data>
+    <data name="SwitchToDarkMode" xml:space="preserve">
+        <value>Switch To Dark Mode</value>
+    </data>
+    <data name="AccentColor" xml:space="preserve">
+        <value>Accent Color</value>
+    </data>
+    <data name="Language" xml:space="preserve">
+        <value>Language</value>
+    </data>
     <data name="Home" xml:space="preserve">
         <value>Home</value>
-    </data>     
+    </data>
     <data name="Counter" xml:space="preserve">
         <value>Counter</value>
-    </data>    
+    </data>
     <data name="Weather" xml:space="preserve">
         <value>Weather</value>
-    </data>    
+    </data>
     <data name="HomeText" xml:space="preserve">
         <value>Welcome to your new app Photino.Fun.FluentBlazor!</value>
-    </data>        
+    </data>
     <data name="CurrentCount" xml:space="preserve">
         <value>Current count: </value>
-    </data>    
+    </data>
     <data name="ClickMe" xml:space="preserve">
         <value>Click me</value>
-    </data> 
+    </data>
     <data name="WeatherText" xml:space="preserve">
         <value>This component demonstrates showing data.</value>
     </data>
@@ -29,14 +38,20 @@
     </data>
     <data name="Date" xml:space="preserve">
         <value>Date</value>
-    </data> 
+    </data>
     <data name="TempC" xml:space="preserve">
         <value>Temp. (C)</value>
-    </data> 
+    </data>
     <data name="TempF" xml:space="preserve">
         <value>Temp. (F)</value>
-    </data>     
+    </data>
     <data name="Summary" xml:space="preserve">
         <value>Summary</value>
-    </data>            
+    </data>
+    <data name="Success" xml:space="preserve">
+        <value>Success</value>
+    </data>
+    <data name="Error" xml:space="preserve">
+        <value>Error</value>
+    </data>
 </root>
